@@ -1,0 +1,170 @@
+
+/* تنظیمات عمومی */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    direction: rtl;
+    background-color: #f8f1e7;
+    color: #3e2723;
+}
+
+/* سربرگ سایت */
+.header {
+    background-color: #4e342e;
+    color: white;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #d7a86e;
+}
+
+.order-button {
+    background-color: #d7a86e;
+    color: #3e2723;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* بخش معرفی */
+.hero {
+    min-height: 500px;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content span {
+    color: #a56b36;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    color: #6d5b50;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #6d4c41;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.main-button:hover {
+    background-color: #3e2723;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* ویژگی های کافه */
+.features {
+    background-color: #ead7bd;
+    padding: 40px 8%;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature h3 {
+    margin: 12px 0;
+}
+
+.feature p {
+    color: #6d5b50;
+}
+
+/* پایین سایت */
+.footer {
+    background-color: #4e342e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* نمایش در موبایل */
+@media (max-width: 768px) {
+
+    .header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+}
