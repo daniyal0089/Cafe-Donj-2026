@@ -292,3 +292,43 @@ footer {
     }
 }
 }
+.hero h1 {
+    color: #4b2e22 !important;
+}
+
+.hero-content span {
+    color: #d6a75c;
+}
+header a {
+    color: white !important;
+    text-decoration: none;
+}
+
+header .btn,
+header .order-button {
+    background-color: #4b2e22 !important;
+    color: white !important;
+}
+
+header a:hover {
+    color: #d6a75c !important;
+}
+.feature {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #0002;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-7px);
+}
+
+.feature h3 {
+    color: #4b2e22;
+}
+
+.feature p {
+    color: #705344;
+}
